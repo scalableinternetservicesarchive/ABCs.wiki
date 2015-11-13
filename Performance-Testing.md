@@ -1,6 +1,6 @@
 # Aspects Tested
-- [ ] User querying stocks (**due Nov. 6th**)
-- [ ] User favoriting stocks (**due Nov. 6th**)
+- [x] User querying stocks (**due Nov. 6th**)
+- [x] User favoriting stocks (**due Nov. 6th**)
 - [ ] Critical path (**due Nov. 13th**)
     - [ ] See how vertical scaling helps
     - [ ] Test on medium-large DB (~10,000 records)
