@@ -5,6 +5,27 @@
     - [ ] See how vertical scaling helps
     - [ ] Test on medium-large DB (~10,000 records)
 
+# Goal
+* Test performance of website by having an "average" user do something normal
+
+# Prep work
+* Generate 2,500 user accounts
+* Each account should have ~4 favorites
+* There should be 1 (or a few) stocks that aren't favorited, but cached
+
+# Script
+* User logs in
+* User visits dashboard
+* User visits dashboard for a stock not favorited
+* User favorites stock
+* User visits dashboard for favorites
+    * randomize the order?
+* User unfavorites the stock it favorited during test
+* User logs out
+
+# Clean up
+* None
+
 # Aspects to Test
 ## User querying stocks
 * Should hit current price, historical prices, and sentiment data (graph)
