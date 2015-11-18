@@ -1,9 +1,9 @@
 # Aspects Tested
 - [x] User querying stocks (**due Nov. 6th**)
 - [x] User favoriting stocks (**due Nov. 6th**)
-- [ ] Critical path (**due Nov. 13th**)
-    - [ ] See how vertical scaling helps
-    - [ ] Test on medium-large DB (~10,000 records)
+- [x] Critical path (**due Nov. 13th**)
+    - [x] See how vertical scaling helps
+    - [x] Test on medium-large DB (~10,000 records)
 
 # Goal
 * Test performance of website by having an "average" user do something normal
@@ -13,6 +13,14 @@
 * Generate 2,500 user accounts
 * Each account should have ~4 favorites
 * There should be 1 (or a few) stocks that aren't favorited, but cached
+
+# Instance Configurations
+* Follow these instructions to keep a consistent testing environment
+* Use this [chart](https://aws.amazon.com/ec2/instance-types/) to see how many CPUs are available
+* Set ProcessParallelism to be the number of available CPUs
+* Leave each process single threaded
+* Make servers for `M3Medium`, `M3Large`, `M3XLarge` and `M32XLarge` using our custom `SinglePassengerENV.json` or `MultiPassengerENV.json` files
+* If making a load balanced server, have 2 instances running and use the same instance type for the database (`db.<instance type chosen for server>`).
 
 # Script
 * User logs in
