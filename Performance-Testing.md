@@ -9,6 +9,7 @@
 * Test performance of website by having an "average" user do something normal
 
 # Prep work
+* call `scripts/warm_cache.py` to warm up the cache
 * Generate 2,500 user accounts
 * Each account should have ~4 favorites
 * There should be 1 (or a few) stocks that aren't favorited, but cached
